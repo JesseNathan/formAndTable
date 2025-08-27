@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Datang</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+  <body class="bg-[#212121] flex flex-col justify-center items-center min-h-screen relative">
+  <!-- Title -->
+   <div class="w-max text-center overflow-hidden  ">
+     <h1 class="text-8xl text-white font-extrabold drop-shadow-lg animate-reveal animate-fadeOut">
+       SELAMAT DATANG
+     </h1>
+     
+    </div>
+     <!-- Loading -->
+     <i class="fa-solid fa-spinner fa-spin-pulse fa-2xl text-[#00bfff] text-[60px] absolute bottom-[190px] opacity-0 animate-[fadeIn_2s_ease_2s_forwards,spin_2s_linear_infinite,fadeOut_1s_ease_5s_forwards]"></i>
+
+
+    
+
+  <!-- Subtitle -->
+  <h2 class="absolute bottom-10 text-xl  text-center rounded-lg w-[400px] text-white tracking-wide ">
+    Deswa Solusi Multitama.
+  </h2>
+
+  <style>
+      @keyframes leftToRight {
+    from {
+      -webkit-mask-size: 0% 100%;  /* mulai transparan penuh */
+              mask-size: 0% 100%;
+    }
+    to {
+      -webkit-mask-size: 100% 100%; /* penuh terlihat */
+              mask-size: 100% 100%;
+    }
+  }
+
+    @keyframes slideIn{
+    0%{
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    100%{
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+   @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+   @keyframes fadeOut {
+    0% { 
+      opacity: 1; 
+      transform: translateY(50%);
+    }
+    100% {
+      opacity: 0;      
+      transform: translateY(0);
+    }
+  }
+
+  .animate-reveal {
+    -webkit-mask-image: linear-gradient(to right, #000 100%, transparent 100%);
+            mask-image: linear-gradient(to right, #000 100%, transparent 100%);
+    -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+
+    animation: leftToRight 2.5s ease-out forwards, slideIn 1s ease-in-out forwards;
+  }
+
+  </style>
+
+</body>
+</html>

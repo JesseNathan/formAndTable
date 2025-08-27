@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    @keyframes leftToRight {
+      from {
+        -webkit-mask-size: 0% 100%;  /* mulai transparan penuh */
+                mask-size: 0% 100%; 
+      }
+      to {
+        -webkit-mask-size: 100% 100%; /* penuh terlihat */
+                mask-size: 100% 100%;
+      }
+    }
+
+    @keyframes slideIn{
+      0%{
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      100%{
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+    .animate-reveal {
+      /* gradient horizontal untuk menampilkan teks dari kiri ke kanan */
+      -webkit-mask-image: linear-gradient(to right, #000 100%, transparent 100%);
+              mask-image: linear-gradient(to right, #000 100%, transparent 100%);
+      -webkit-mask-repeat: no-repeat;
+              mask-repeat: no-repeat;
+
+      animation: leftToRight 2s ease-in-out forwards, slideIn 1s ease-in-out forwards;
+  }
+
+
+</style>
+
+<body class="bg-[#212121] flex justify-center items-center min-h-screen relative">
+  <form class="text-white flex flex-col max-w-[400px] px-[20px] py-[30px] rounded-lg relative bg-[#1a1a1a] border-[1px] border-[#333] gap-[10px] animate-[fadeInUp_0.6s_ease-in-out] duration-800">
+    <div class="w-max text-center flex">
+      <div class="h-[18px] w-[18px] rounded-full animate-pulse bg-[#00bfff] self-center"></div>
+      <h1 class="text-lg text-white font-semibold pl-[10px] text-[#00bfff]  drop-shadow-lg animate-reveal" >
+      SIGN PAGE
+      </h1>
+    </div>
+
+    <p class="text-sm text-[rgba(255,255,255,0.7)]">Signup now and get full access to our web. </p>
+    <div class="flex w-full gap-[6px]">
+      <label class="relative block">
+        <input type="text" placeholder=" " required
+          class="peer bg-[#333] text-white w-full pl-[20px] pt-[12px] pr-[8px] pb-[10px] outline-none border border-[rgba(105,105,105,0.397)] text-base rounded-lg" />
+
+        <span
+          class="absolute left-[20px] top-[12px] text-[rgba(255,255,255,0.5)] text-base transition-all ease-in-out duration-300 peer-placeholder-shown:top-[12.5px] peer-placeholder-shown:text-base peer-focus:top-[-4px] peer-focus:text-[.8em] peer-focus:text-[#00bfff] peer-valid:top-[-4px] peer-valid:text-[.8em] peer-valid:text-[#00bfff]">
+          Firstname
+        </span>
+      </label>
+
+      <label class="relative block">
+        <input type="text" placeholder=" " required
+          class="peer bg-[#333] text-white w-full pl-[20px] pt-[12px] pr-[8px] pb-[10px] outline-none border border-[rgba(105,105,105,0.397)] text-base rounded-lg" />
+
+        <span
+          class="absolute left-[20px] top-[12px] text-[rgba(255,255,255,0.5)] text-base transition-all ease-in-out duration-300 peer-placeholder-shown:top-[12.5px] peer-placeholder-shown:text-base peer-focus:top-[-4px] peer-focus:text-[.8em] peer-focus:text-[#00bfff] peer-valid:top-[-4px] peer-valid:text-[.8em] peer-valid:text-[#00bfff]">
+          Lastname
+        </span>
+      </label>
+    </div>  
+            
+    <label class="relative block">
+      <input type="text" placeholder=" " required
+        class="peer bg-[#333] text-white w-full pl-[20px] pt-[12px] pr-[8px] pb-[10px] outline-none border border-[rgba(105,105,105,0.397)] text-base rounded-lg" />
+
+      <span
+        class="absolute left-[20px] top-[12px] text-[rgba(255,255,255,0.5)] text-base transition-all ease-in-out duration-300 peer-placeholder-shown:top-[12.5px] peer-placeholder-shown:text-base peer-focus:top-[-4px] peer-focus:text-[.8em] peer-focus:text-[#00bfff] peer-valid:top-[-4px] peer-valid:text-[.8em] peer-valid:text-[#00bfff]">
+        Email
+      </span>
+    </label>
+        
+    <label class="relative block">
+      <input type="text" placeholder=" " required
+        class="peer bg-[#333] text-white w-full pl-[20px] pt-[12px] pr-[8px] pb-[10px] outline-none border border-[rgba(105,105,105,0.397)] text-base rounded-lg" />
+
+      <span
+        class="absolute left-[20px] top-[12px] text-[rgba(255,255,255,0.5)] text-base transition-all ease-in-out duration-300 peer-placeholder-shown:top-[12.5px] peer-placeholder-shown:text-base peer-focus:top-[-4px] peer-focus:text-[.8em] peer-focus:text-[#00bfff] peer-valid:top-[-4px] peer-valid:text-[.8em] peer-valid:text-[#00bfff]">
+        Password
+      </span>
+    </label>
+
+    <label class="relative block">
+      <input type="text" placeholder=" " required
+        class="peer bg-[#333] text-white w-full pl-[20px] pt-[12px] pr-[8px] pb-[10px] outline-none border border-[rgba(105,105,105,0.397)] text-base rounded-lg" />
+
+      <span
+        class="absolute left-[20px] top-[12px] text-[rgba(255,255,255,0.5)] text-base transition-all ease-in-out duration-300 peer-placeholder-shown:top-[12.5px] peer-placeholder-shown:text-base peer-focus:top-[-4px] peer-focus:text-[.8em] peer-focus:text-[#00bfff] peer-valid:top-[-4px] peer-valid:text-[.8em] peer-valid:text-[#00bfff]">
+        Confirm Password
+      </span>
+    </label>
+
+    <button class="border-none outline-none p-[10px] rounded-[10px] text-white text-[16px] transition-all ease-in-out duration-300 bg-[#00bfff] hover:bg-[#00bfff96]">
+      <a href="sukses.html">Submit</a>
+    </button>
+
+    <p class="text-center text-[rgba(255,255,255,0.7)]">Already have an acount ? 
+      <a href="#" class="text-[#00bfff] hover:text-royalblue hover:underline">Sign-in</a> 
+    </p>
+  </form>
+  <!-- Title -->
+   <!-- <div class="w-max text-center overflow-hidden">
+     <h1 class="text-8xl text-white font-extrabold drop-shadow-lg animate-reveal" >
+     SIGN PAGE
+     </h1>
+   </div> -->
+   
+   
+
+  <!-- Button -->
+  <!-- <a href="sukses.html"
+    class="absolute bottom-10 bg-white text-2xl text-center rounded-lg w-[220px] h-[50px] font-extrabold flex items-center justify-center hover:bg-gray-500 animate-pulse ">
+    SIGN
+  </a> -->
+</body>
+
+
+</html>

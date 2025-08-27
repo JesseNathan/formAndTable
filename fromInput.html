@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+
+</style>
+
+<body class="bg-zinc-900 min-h-screen">
+  <div class="bg-zinc-900 p-8 rounded-lg w-full max-w-8xl">
+    <div class="flex items-center gap-2 py-2">
+        <button class="p-2 rounded-full hover:opacity-[.8] text-white">
+           <i class="fa-solid fa-circle-arrow-left fa-2xl"></i>
+
+        </button>
+        <h1 class="text-3xl font-bold text-white">Add Activity</h1>
+    </div>
+
+    <!-- Formulir -->
+    <form class="space-y-4 py-6 px-5 ">
+      <!-- Milih Perusahaan -->
+      <div>
+        <label class="block text-white mb-1">Pilih Perusahaan</label>
+        <div class="relative">
+            <select class="w-full h-12 p-3 rounded-md bg-gray-100 text-black focus:outline-none appearance-none">
+              <option value="">Pilih Perusahaan</option>
+              <option value="perusahaan1">Perusahaan 1</option>
+              <option value="perusahaan2">Perusahaan 2</option>
+            </select>
+             <span class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none before:content-[''] before:absolute before:-left-3 before:top-1/2 before:-translate-y-1/2 
+               before:w-[2px] before:h-12 before:bg-gray-400"">
+            <i class="fa-solid fa-chevron-down"></i>
+        </span>
+        </div>
+      </div>
+
+      <!-- Jenis -->
+      <div>
+        <label class="block text-white mb-1">Jenis Perusahaan</label>
+        <div class="relative">
+        <select class="w-full p-3 rounded-md bg-gray-100 text-gray-900 focus:outline-none appearance-none">
+            <option value="">Pilih Perusahaan</option>
+            <option value="swasta">Swasta</option>
+            <option value="bumn">BUMN</option>
+            <option value="umkm">UMKM</option>
+            <option value="retail">RETAIL</option>
+        </select>
+        <span class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none before:content-[''] before:absolute before:-left-3 before:top-1/2 before:-translate-y-1/2 
+               before:w-[2px] before:h-12 before:bg-gray-400"">
+            <i class="fa-solid fa-chevron-down"></i>
+        </span>
+        </div>
+      </div>
+
+      <!-- Source of Business -->
+      <div>
+        <label class="block text-white mb-1">Source of Business</label>
+        <input type="text" placeholder="Masukkan sumber bisnis"
+          class="w-full p-3 rounded-md bg-gray-100 text-gray-900 focus:outline-none">
+      </div>
+
+      <!-- Nomor Aktivitas -->
+      <div>
+        <label class="block text-white mb-1">No Aktivitas</label>
+        <input type="text" placeholder="Masukkan nomor aktivitas"
+          class="w-full p-3 rounded-md bg-gray-100 text-gray-900 focus:outline-none">
+      </div>
+
+      <!-- Button -->
+    </form>
+    <button type="submit" 
+      class="w-fit px-4 py-2 bg-blue-800 text-white font-medium rounded-lg hover:bg-blue-700 transition mx-5 my-4">
+      + Add Activity
+    </button>
+</div>
+</body>
+</html>

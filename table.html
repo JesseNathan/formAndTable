@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabel Activity</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        opacity: 0;
+        cursor: pointer;
+    }
+</style>
+<body class="bg-[#2B2B2B] text-white">
+    <!-- Header -->
+    <header class="flex items-center justify-between px-6 py-4 bg-[#2B2B2B] h-[100px] fixed top-0 left-0 right-0 z-50>
+        <div class="flex items-center gap-3">
+        <button class="hover:opacity-[.8]">
+           <i class="fa-solid fa-circle-arrow-left fa-2xl"></i>
+        </button>
+        <h1 class="text-3xl font-bold">Tabel Activity</h1>
+        </div>
+
+        <!-- Penanggalan -->
+        <div class="flex items-center gap-3">
+        <div class="relative">
+            <input type="date" class="bg-[#444] text-white px-3 py-2 rounded-lg appearance-none w-max" placeholder="Tanggal Dibuat">
+            <span class="absolute right-3 z-3 top-1/2 -translate-y-1/2 text-white pointer-events-none" >
+              <i class="fa-solid fa-calendar-days"></i>
+            </span>
+        </div>
+
+        <div class="relative ">
+            <select class="bg-[#444] text-white px-3 py-2 rounded-lg appearance-none w-[140px]">
+                <option>Descending</option>
+                <option>Ascending</option>
+            </select>
+            <span class="absolute right-3 text-white -translate-y-1/2 top-1/2 pointer-events-none" >
+             <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </span>
+        </div>
+
+        <!-- Search -->
+        <div class="relative">
+            <span class="absolute left-0 inset-y-0 flex items-center pl-2">
+                <i class="fa-solid fa-search fa-lg"></i>
+            </span>
+            <input type="text" placeholder="Cari..." class="bg-[#444] text-white pl-10 pr-4 py-2 rounded-lg focus:outline-none" id="searchInput">
+            <button class="bg-blue-400 hover:bg-blue-500 px-6 py-2 rounded-lg" id="searchBtn">
+                Cari
+            </button>
+        </div>
+        </div>
+    </header>
+
+    <div class="flex items-center justify-center mt-[160px] mb-[80px]">
+        <div class="overflow-x-auto w-full">
+          <table class="min-w-full text-lg text-left text-white border border-gray-700 text-center">
+            <!-- Table Header -->
+            <thead class="">
+              <tr>
+                <th class="px-6 py-4 font-bold">No</th>
+                <th class="px-6 py-4 font-bold">Nama Activity</th>
+                <th class="px-6 py-4 font-bold">Jenis Perusahaan</th>
+                <th class="px-6 py-4 font-bold">Referal</th>
+                <th class="px-6 py-4 font-bold">Aksi</th>
+              </tr>
+            </thead>
+      
+            <!-- Table Body -->
+            <tbody>
+              <tr class="border-t border-gray-700">
+                <td class="px-6 py-4">1</td>
+                <td class="px-6 py-4">Nama Group</td>
+                <td class="px-6 py-4">Retail</td>
+                <td class="px-6 py-4">Teman</td>
+                <td class="px-6 py-4 space-x-2">
+                  <button class="bg-blue-400 hover:bg-blue-500 px-4 py-2 rounded-lg">Detail</button>
+                  <button class="bg-green-400 hover:bg-green-500 px-4 py-2 rounded-lg">Create Plan</button>
+                  <button class="bg-orange-400 hover:bg-orange-500 px-4 py-2 rounded-lg">Create Hasil</button>
+                </td>
+              </tr>
+            </tbody>
+           
+          </table>
+        </div>
+      </div>    
+
+      <button type="submit" 
+      class="w-fit px-5 py-3 bg-green-700 text-white font-medium rounded-lg hover:bg-green-600 transition ml-10 my-4 fixed bottom-0">
+      + Add Activity
+    </button>
+</body>
+<script>
+    const input = document.getElementById("searchInput");
+    const btn = document.getElementById("searchBtn");
+
+    //tekan enter untuk klik tombol cari
+    input.addEventListener("keydown", function(e) {
+        if (e.key === "Enter") {
+        e.preventDefault();
+        btn.click(); // jalankan klik tombol
+        }
+    });
+
+    btn.addEventListener("click", function(){
+        input.value = ""; //kosongkan input setelah aksi
+    })
+</script>
+</html>
